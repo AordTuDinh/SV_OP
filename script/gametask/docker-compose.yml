@@ -1,0 +1,12 @@
+mashi:
+    container_name: gametask
+    dockerfile: Dockerfile
+    build: .
+    #ports:
+    #    - "9030:9030"
+    volumes:
+        - $PWD:/root/app
+        - $HOME/.m2:/root/.m2
+    net: host
+    restart: always
+    #log_driver: none

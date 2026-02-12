@@ -1,0 +1,20 @@
+{
+    "name": "152 - Cum 1",
+    "telegram": {
+        "prefix": "OP Viet",
+        "redisChannel": "telegram",
+        "botId": "bot1183017738:AAGIm8dZxjpsXzKWZtqhLLbd7Pk5yyrUmeg",
+        "chatId": "-422420629"
+    },
+    "redis": {
+        "pubSubHost": "redis",
+        "gameHost": "redis10"
+    },
+    "mysqlUsername": "dsonserver1",
+    "memcached": [
+        "memcached:11211",
+        "memcached2:11211"
+    ],
+    "mongodb": "mongo:27017",
+    "backdoor": 6661
+}

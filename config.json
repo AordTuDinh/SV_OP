@@ -1,0 +1,29 @@
+{
+  "name": "ServerTest",
+  "battleFake": false,
+  "db": {
+    "mysqlUsername": "dsonserver1",
+    "entity1": "hikari1",
+    "entity2": "hikari2",
+    "entity3": "resource"
+  },
+  "telegram": {
+    "prefix": "OP Viet",
+    "redisChannel": "telegram",
+    "botId": "bot1183017738:AAGIm8dZxjpsXzKWZtqhLLbd7Pk5yyrUmeg",
+    "chatId": "-422420629"
+  },
+  "redis": {
+    "pubSubHost": "localhost",
+    "gameHost": "localhost",
+    "redis3": "redis3",
+    "redisEvent": "redis2"
+  },
+  "memcached": [
+    "memcached:11211",
+    "memcached2:11211"
+  ],
+  "mysqlUsername": "dsontest",
+  "mongodb": "localhost:27017",
+  "backdoor": 8080
+}

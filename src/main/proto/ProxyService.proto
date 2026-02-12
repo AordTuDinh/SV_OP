@@ -1,0 +1,81 @@
+//option java_multiple_files = true;
+//option java_package = "net.k2.grpc";
+//option go_package = "./;proto";
+//
+//package proto;
+//
+//// To build proxy, we need to mark some lines with "//\\"
+//
+////\\import "google/api/annotations.proto";
+//
+////message ListCommonVector {
+////  repeated CommonVector aVector = 1;
+////}
+////
+////message CommonVector {
+////  repeated int64 aLong = 1;
+////  repeated string aString = 2;
+////}
+//
+////message PbReUser{
+////  optional int32 userId = 1;
+////  optional int32 serverId = 2;
+////  optional int64 power = 3;
+////}
+//
+////message PbArenaSwapStatusRequest{
+////  PbReUserArenaSwap pbReUserArenaSwap = 1;
+////}
+//message PbProxyResponse {
+//  repeated PbProxyAction aAction = 1;
+//}
+//
+//
+//message PbProxyRequest {
+//  optional int32 userId = 1;
+//  optional int32 serverId = 2;
+//  optional int64 power = 3;
+//  repeated PbProxyAction aAction = 4;
+//}
+//
+//message PbProxyAction {
+//  optional int32 typeAction = 1;
+//  optional int32 actionId = 2;
+//  optional bytes data = 3;
+//}
+//
+//
+////message PbArenaSwapStatusResponse{
+////  optional string errMessageKey = 1;
+////  PbReUserArenaSwap pbReUserArenaSwap = 2;
+////  optional bool hasNotify = 3;
+////}
+//
+////message PbReUserArenaSwap{
+////  optional int32 userId = 1;
+////  optional int32 eventId = 2;
+////  optional int32 serverId = 3;
+////  optional int32 cluster = 4;
+////  optional int32 defNotify = 5;
+////  optional int32 physicalServer = 6;
+////  optional int32 point = 7;
+////  optional int32 attackNumber = 8;
+////  optional int32 attackDate = 9;
+////  optional int32 buyNumber = 10;
+////  optional int32 buyDate = 11;
+////  optional int32 power = 12;
+////  optional int64 receive = 13;
+////  optional bool defTeam = 14;
+////  optional string logs = 15;
+////  optional string datePoint = 16;
+////  optional string rank = 17;
+////}
+//
+////message PbAction {
+////  optional int32 actionId = 1;
+////  optional bytes data = 2;
+////}
+//
+//service ProxyRequestService{
+//  rpc proxyRequest(PbProxyRequest) returns (PbProxyResponse);
+//}

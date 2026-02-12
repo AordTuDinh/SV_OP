@@ -1,0 +1,97 @@
+glances
+
+redis-cli info memory
+
+optimize DB
+pt-online-schema-change --critical-load="Threads_running=1000" --alter-foreign-keys-method=auto --set-vars="foreign_key_checks=0" --alter "ENGINE=InnoDB" D=dson,t=user_mail --execute
+pt-online-schema-change --critical-load="Threads_running=1000" --alter-foreign-keys-method=auto --set-vars="foreign_key_checks=0" --alter "ENGINE=InnoDB" D=dson,t=war_clan_user --execute
+pt-online-schema-change --critical-load="Threads_running=1000" --alter-foreign-keys-method=auto --set-vars="foreign_key_checks=0" --alter "ENGINE=InnoDB" D=dson,t=user_dungeon --execute
+pt-online-schema-change --critical-load="Threads_running=1000" --alter-foreign-keys-method=auto --set-vars="foreign_key_checks=0" --alter "ENGINE=InnoDB" D=dson,t=user_material --execute
+pt-online-schema-change --critical-load="Threads_running=1000" --alter-foreign-keys-method=auto --set-vars="foreign_key_checks=0" --alter "ENGINE=InnoDB" D=dson,t=user_hero --execute
+pt-online-schema-change --critical-load="Threads_running=1000" --alter-foreign-keys-method=auto --set-vars="foreign_key_checks=0" --alter "ENGINE=InnoDB" D=dson,t=user_artifact --execute
+pt-online-schema-change --critical-load="Threads_running=1000" --alter-foreign-keys-method=auto --set-vars="foreign_key_checks=0" --alter "ENGINE=InnoDB" D=dson,t=user_item --execute
+pt-online-schema-change --critical-load="Threads_running=1000" --alter-foreign-keys-method=auto --set-vars="foreign_key_checks=0" --alter "ENGINE=InnoDB" D=dson,t=user_pet --execute
+
+tail -f /home/docker/php/nginx/logs/game-access.log |awk '$3>5'
+tail -f slow.log | awk '$8>3000'
+awk '{print $3}' access.log
+
+sv 59 port 6666
+cậu có thể sửa config ở file
+/home/docker/php/nginx/conf.d/
+
+sửa xong thì chạy lệnh này để test config
+docker exec php-nginx nginx -t
+docker exec php-nginx nginx -s reload
+
+GameServer port Nginx
+http://103.9.206.139:7001/admin/cfg/reload/config_trialNew
+http://103.9.206.59:7001/admin/cfg/reload/config_trialNew
+http://103.9.206.139:7001/admin/cfg/reload/config_trialNew
+
+curl "http://103.9.206.152:7001/admin/cfg/liveTask/heroStar";
+curl "http://103.9.206.152:7002/admin/cfg/liveTask/heroStar";
+curl "http://103.9.206.59:7001/admin/cfg/liveTask/heroStar";
+curl "http://103.9.206.139:7001/admin/cfg/liveTask/heroStar";
+curl "http://103.9.206.180:7001/admin/cfg/liveTask/heroStar";
+
+http://103.9.206.180:7001/admin/cfg/reloadSysMail
+
+
+http://103.9.206.139:7001/admin/cfg/liveTask/dropEvent
+http://103.9.206.59:7001/admin/cfg/liveTask/dropEvent
+http://103.9.206.152:7001/admin/cfg/liveTask/dropEvent
+
+wget "http://103.9.206.152:7001/admin/cfg/reload/config_dropItem";
+wget "http://103.9.206.139:7001/admin/cfg/reload/config_dropItem";
+wget "http://103.9.206.59:7001/admin/cfg/reload/config_dropItem";
+
+wget "http://103.9.206.152:6661/admin/cfg/reload/config_account";
+wget "http://103.9.206.139:7001/admin/cfg/reload/config_account";
+wget "http://103.9.206.59:7001/admin/cfg/reload/config_account";
+
+bảng log_nap_koin nếu cp=TEST tức là nạp bù qua cms (ko tính doanh thu)
+
+tạm bỏ 1 số query trong khoảng 30p
+- hasMail
+- insert into dson_main.random_hero(date_created, k, hero_id, number) values('20200902', '1', '209', 1) ON DUPLICATE KEY UPDATE number=number+1
+
+crontab
+0 * * * * curl "http://123.30.106.44:6661/admin/cfg/liveTask/heroStar" > star44.txt;curl "http://103.9.206.59:7001/admin/cfg/liveTask/heroStar" > star59.txt;curl "http://103.9.206.139:7001/admin/cfg/liveTask/heroStar" > star139.txt
+
+0 * * * * curl "http://123.30.106.44:6661/admin/cfg/liveTask/dropEvent" > dropEvent44.txt;curl "http://103.9.206.59:7001/admin/cfg/liveTask/dropEvent" > dropEvent59.txt;curl "http://103.9.206.139:7001/admin/cfg/liveTask/dropEvent" > dropEvent139.txt
+
+
+SELECT
+  TABLE_NAME AS `Table`,
+  ROUND((DATA_LENGTH + INDEX_LENGTH) / 1024 / 1024) AS `Size (MB)`
+FROM
+  information_schema.TABLES
+WHERE
+    TABLE_SCHEMA = "dson"
+  AND
+    TABLE_NAME = "user_mail"
+ORDER BY
+  (DATA_LENGTH + INDEX_LENGTH)
+DESC;
+
+SELECT
+    table_rows "Rows Count"
+FROM
+    information_schema.tables
+WHERE
+    table_name="user_mail"
+AND
+    table_schema="dson";
+
+SELECT table_schema "database name", sum( data_length + index_length ) / 1024 / 1024 "database size in MB", sum( data_free )/ 1024 / 1024 "free reclaimable space in MB" FROM information_schema.TABLES GROUP BY table_schema;
+
+curl "http://103.9.206.139:7001/admin/cfg/reload/config_account";
+curl "http://103.9.206.59:7001/admin/cfg/reload/config_account";
+curl "http://103.9.206.152:7001/admin/cfg/reload/config_account";
+
+Các table copy sang
+res_item
+res_item_use
+config_help
+config_language

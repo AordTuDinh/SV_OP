@@ -1,0 +1,50 @@
+SELECT time, state, user, SUBSTRING(REPLACE(info,"\n",""),1,120) info FROM information_schema.processlist WHERE command!="Sleep" AND TIME>0 ORDER BY time DESC, id
+
+delete from dson.user_material where type_id=1 and material_id in (300030,300029,300028,300020,300019,300018,300014,300013,300012,300004,300003)
+
+Mashi:
+Sid=4 -> 374054 - 92017121015
+Sid=1 -> 7485006 - 92017121015
+
+347011,749833,1195143,492363,1673274,1674974,1676882,1878422
+
+nick a bao:
+id	server	main_id	username
+353554	6	338501	6_gosu_92017146683
+
+
+bảng log_nap_koin nếu cp=TEST tức là nạp bù qua cms (ko tính doanh thu)
+
+Deploy cho bản mới
+- config_dailyQuest
+- config_challenge
+
+DBHelper
+UserMailEntity
+
+insert into dson.log_user_labyrinth(map_mode, floor, pos_row, number) (select map_mode, floor, pos_row, count(*) from dson.user_labyrinth where event_id=2 group by map_mode, floor, pos_row);
+
+http:// 103.9.206.152:6661/status
+http://103.9.206.152:6661/status/mysql
+http://103.9.206.152:6661/status/memcached
+http://103.9.206.152:6661/status/memcached/reset
+
+http://cms.one.grepgame.com/res/config/summon/main
+http://103.9.206.152:6700/rate/item/2029/10
+
+Acc bản Eng
+a bao: 316900
+
+cd ~/simulate7201
+ln -s ../game/log4j.xml ./
+ln -s ../game/pom.xml ./
+ln -s ../game/target ./
+ln -s ../game/battlelogs ./
+chmod +x *
+
+cd ~/simulate7202
+ln -s ../game/log4j.xml ./
+ln -s ../game/pom.xml ./
+ln -s ../game/target ./
+ln -s ../game/battlelogs ./
+chmod +x *

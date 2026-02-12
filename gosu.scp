@@ -1,0 +1,5 @@
+open sftp://root@103.9.206.145:2012 -privatekey=C:\Users\vieth\.ssh\id_rsa.ppk
+
+synchronize remote D:\grepcode\server\luffy3q\target /root/test/target
+
+echo synchronize remote D:\grepcode\server\luffy3q\target /root/test/target

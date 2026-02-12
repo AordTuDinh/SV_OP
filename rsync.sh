@@ -1,0 +1,1 @@
+rsync -rvzt -e 'ssh -p 2012' /home/mashi/workspace/server/luffy3q/target/ luffy@103.9.206.59:/home/luffy/6663/target

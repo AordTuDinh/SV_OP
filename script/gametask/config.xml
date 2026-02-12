@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <server>
+        <!-- Server settings -->
+        <id>1</id>
+        <port>7101</port>
+        <battlePort>7001</battlePort>
+        <welcome>HTTP Socket Proxy version 1.0</welcome>
+        <type>real</type>
+        <eventHost>localhost</eventHost>
+        <!-- second -->
+        <idle>300</idle>
+        <test>false</test>
+        <!-- milisecond -->
+        <remoteConnectTimeout>700</remoteConnectTimeout>
+        <remoteTimeout>12000</remoteTimeout>
+        <remoteTimeoutShort>3000</remoteTimeoutShort>
+        <user>n}yx}o|#o|</user>
+        <pass>$Y?smKzsAY;=>"[SxYTou"!K$>PB=Y</pass>
+        <db>idle</db>
+        <entityName>hikari1</entityName>
+    </server>
+    <!--
+        Client
+    -->
+    <client>
+        <maxClients>100000</maxClients>
+        <timeout>20</timeout>
+        <!-- delimiter can be: unix, win, mac, nul -->
+        <lineDelimiter>win</lineDelimiter>
+    </client>
+
+    <!--    Cache    -->
+    <memcache>
+        <host>memcached</host>
+        <port>11211</port>
+    </memcache>
+    <cache>
+        <redis>redis2</redis>
+        <!-- num of cache items -->
+        <maxcache>10000</maxcache>
+        <!-- second: 1/2 day-->
+        <time>43200</time>
+    </cache>
+    <monitor>
+        <koin>true</koin>
+        <useronline>true</useronline>
+    </monitor>
+</config>

@@ -1,0 +1,21 @@
+type = 1 : đánh gây damage
+    effectType:
+        1: đánh thường
+        2: đánh không tránh được
+
+type = 2 : buff hiệu ứng
+    effectType:
+        1: buff chỉ số chính
+            info: [chỉ số lấy điểm, chỉ số buff, %buff, số turn]
+        2: buff chỉ số phụ
+        3: buff hiệu ứng gì đó
+            info: hiệu ứng, số lượt
+target đối thủ
+	1: gần nhất
+	2: hàng dưới
+	3: hàng trên
+	4: cả đội
+
+target teamRequired mình
+	100: bản thân
+	101: cả đội

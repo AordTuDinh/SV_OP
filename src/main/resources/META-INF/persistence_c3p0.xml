@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd"
+             version="2.0" xmlns="http://java.sun.com/xml/ns/persistence">
+    <persistence-unit name="hikari1">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://local.db:3307/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="dsonserver1"/>
+            <property name="hibernate.connection.password" value="wO5icApi7O134uQInOJekutAw4F83O"/>
+
+            <!-- Custom properties -->
+            <!--            <property name="hibernate.ejb.naming_strategy" value="org.hibernate.cfg.ImprovedNamingStrategy"/>-->
+            <!--            <property name="hibernate.ejb.naming_strategy" value="jpa"/>-->
+            <!--<property name="hibernate.show_sql" value="true"/>-->
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="hibernate.connection.provider_class" value="org.hibernate.hikaricp.internal.HikariCPConnectionProvider" />
+
+            <property name="hibernate.hikari.minimumIdle" value="5" />
+            <property name="hibernate.hikari.maximumPoolSize" value="200" />
+            <property name="hibernate.hikari.idleTimeout" value="18000000" /> <!-- 5 hour -->
+
+        </properties>
+    </persistence-unit>
+    <persistence-unit name="hikari2">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://local.db:3307/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="dsonserver2"/>
+            <property name="hibernate.connection.password" value="wO5icApi7O134uQInOJekutAw4F83O"/>
+
+            <!-- Custom properties -->
+            <!--            <property name="hibernate.ejb.naming_strategy" value="org.hibernate.cfg.ImprovedNamingStrategy"/>-->
+            <!--            <property name="hibernate.ejb.naming_strategy" value="jpa"/>-->
+            <!--<property name="hibernate.show_sql" value="true"/>-->
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="hibernate.connection.provider_class" value="org.hibernate.hikaricp.internal.HikariCPConnectionProvider" />
+
+            <property name="hibernate.hikari.minimumIdle" value="5" />
+            <property name="hibernate.hikari.maximumPoolSize" value="200" />
+            <property name="hibernate.hikari.idleTimeout" value="18000000" /> <!-- 5 hour -->
+
+        </properties>
+    </persistence-unit>
+    <persistence-unit name="hiraki3">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://local.db:3307/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="dsonserver3"/>
+            <property name="hibernate.connection.password" value="wO5icApi7O134uQInOJekutAw4F83O"/>
+
+            <!-- Custom properties -->
+            <!--            <property name="hibernate.ejb.naming_strategy" value="org.hibernate.cfg.ImprovedNamingStrategy"/>-->
+            <!--            <property name="hibernate.ejb.naming_strategy" value="jpa"/>-->
+            <!--<property name="hibernate.show_sql" value="true"/>-->
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="hibernate.connection.provider_class" value="org.hibernate.hikaricp.internal.HikariCPConnectionProvider" />
+
+            <property name="hibernate.hikari.minimumIdle" value="5" />
+            <property name="hibernate.hikari.maximumPoolSize" value="200" />
+            <property name="hibernate.hikari.idleTimeout" value="18000000" /> <!-- 5 hour -->
+
+        </properties>
+    </persistence-unit>
+    <persistence-unit name="greptest">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://local.db:3307/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="dsontest"/>
+            <property name="hibernate.connection.password" value="wO5icApi7O134uQInOJekutAw4F83O"/>
+
+            <!-- Custom properties -->
+            <!--            <property name="hibernate.ejb.naming_strategy" value="org.hibernate.cfg.ImprovedNamingStrategy"/>-->
+            <!--            <property name="hibernate.implicit_naming_strategy" value="org.hibernate.boot.model.naming.ImplicitNamingStrategyLegacyHbmImpl"/>-->
+            <!--<property name="hibernate.show_sql" value="true"/>-->
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="hibernate.connection.provider_class" value="org.hibernate.hikaricp.internal.HikariCPConnectionProvider" />
+
+            <property name="hibernate.hikari.minimumIdle" value="5" />
+            <property name="hibernate.hikari.maximumPoolSize" value="10" />
+            <property name="hibernate.hikari.idleTimeout" value="18000000" /> <!-- 5 hour -->
+        </properties>
+    </persistence-unit>
+    <persistence-unit name="hiraki3local">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://localhost:3314/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="dsontest"/>
+            <property name="hibernate.connection.password" value="wO5icApi7O134uQInOJekutAw4F83O"/>
+
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+
+            <!-- Custom properties -->
+            <!--            <property name="hibernate.ejb.naming_strategy" value="org.hibernate.cfg.ImprovedNamingStrategy"/>-->
+            <!--            <property name="hibernate.ejb.naming_strategy" value="jpa"/>-->
+            <!--<property name="hibernate.show_sql" value="true"/>-->
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="hibernate.connection.provider_class" value="org.hibernate.hikaricp.internal.HikariCPConnectionProvider" />
+
+            <property name="hibernate.hikari.minimumIdle" value="5" />
+            <property name="hibernate.hikari.maximumPoolSize" value="200" />
+            <property name="hibernate.hikari.idleTimeout" value="18000000" /> <!-- 5 hour -->
+        </properties>
+    </persistence-unit>
+
+    <persistence-unit name="grepgame1">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://local.db:3307/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="dsonserver"/>
+            <property name="hibernate.connection.password" value="wO5icApi7O134uQInOJekutAw4F83O"/>
+
+            <!-- Custom properties -->
+            <!--            <property name="grepjobhibernate.ejb.naming_strategy" value="org.hibernate.cfg.ImprovedNamingStrategy"/>-->
+            <!--            <property name="hibernate.ejb.naming_strategy" value="jpa"/>-->
+            <!--<property name="hibernate.show_sql" value="true"/>-->
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="connection.provider_class" value="org.hibernate.c3p0.internal.C3P0ConnectionProvider"/>
+
+            <property name="hibernate.c3p0.min_size" value="5"/>
+            <property name="hibernate.c3p0.max_size" value="100"/>
+            <property name="hibernate.c3p0.acquire_increment" value="5"/>
+            <property name="hibernate.c3p0.timeout" value="18000"/>
+<!--            <property name="hibernate.c3p0.idle_test_period" value="60"/>-->
+<!--            <property name="hibernate.c3p0.preferredTestQuery" value="select 1;"/>-->
+            <property name="hibernate.c3p0.max_statements" value="1000"/>
+            <property name="hibernate.c3p0.unreturnedConnectionTimeout" value="30"/>
+            <property name="hibernate.c3p0.debugUnreturnedConnectionStackTraces" value="true"/>
+
+        </properties>
+    </persistence-unit>
+    <persistence-unit name="grepgame2">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://local.db:3307/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="dsonserver2"/>
+            <property name="hibernate.connection.password" value="wO5icApi7O134uQInOJekutAw4F83O"/>
+
+            <!-- Custom properties -->
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="connection.provider_class" value="org.hibernate.c3p0.internal.C3P0ConnectionProvider"/>
+
+            <property name="hibernate.c3p0.min_size" value="5"/>
+            <property name="hibernate.c3p0.max_size" value="100"/>
+            <property name="hibernate.c3p0.acquire_increment" value="5"/>
+            <property name="hibernate.c3p0.timeout" value="18000"/>
+<!--            <property name="hibernate.c3p0.idle_test_period" value="60"/>-->
+<!--            <property name="hibernate.c3p0.preferredTestQuery" value="select 1;"/>-->
+            <property name="hibernate.c3p0.max_statements" value="1000"/>
+            <property name="hibernate.c3p0.unreturnedConnectionTimeout" value="30"/>
+            <property name="hibernate.c3p0.debugUnreturnedConnectionStackTraces" value="true"/>
+
+        </properties>
+    </persistence-unit>
+    <persistence-unit name="grepgame3">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://local.db:3307/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="dsonserver3"/>
+            <property name="hibernate.connection.password" value="wO5icApi7O134uQInOJekutAw4F83O"/>
+
+            <!-- Custom properties -->
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="connection.provider_class" value="org.hibernate.c3p0.internal.C3P0ConnectionProvider"/>
+
+            <property name="hibernate.c3p0.min_size" value="5"/>
+            <property name="hibernate.c3p0.max_size" value="200"/>
+            <property name="hibernate.c3p0.acquire_increment" value="5"/>
+            <property name="hibernate.c3p0.timeout" value="18000"/>
+<!--            <property name="hibernate.c3p0.idle_test_period" value="60"/>-->
+<!--            <property name="hibernate.c3p0.preferredTestQuery" value="select 1;"/>-->
+            <property name="hibernate.c3p0.max_statements" value="1000"/>
+            <property name="hibernate.c3p0.unreturnedConnectionTimeout" value="30"/>
+            <property name="hibernate.c3p0.debugUnreturnedConnectionStackTraces" value="true"/>
+
+        </properties>
+    </persistence-unit>
+    <persistence-unit name="localtest">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://localhost:3314/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="dsontest"/>
+            <property name="hibernate.connection.password" value="wO5icApi7O134uQInOJekutAw4F83O"/>
+
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="connection.provider_class" value="org.hibernate.c3p0.internal.C3P0ConnectionProvider"/>
+
+            <property name="hibernate.c3p0.max_size" value="10"/>
+            <property name="hibernate.c3p0.min_size" value="5"/>
+            <property name="hibernate.c3p0.timeout" value="60"/>
+            <property name="hibernate.c3p0.max_statements" value="0"/>
+            <property name="hibernate.c3p0.idle_test_period" value="60"/>
+            <property name="hibernate.c3p0.acquire_increment" value="5"/>
+            <property name="hibernate.c3p0.preferredTestQuery" value="select 1;"/>
+
+            <property name="hibernate.c3p0.unreturnedConnectionTimeout" value="30"/>
+            <property name="hibernate.c3p0.debugUnreturnedConnectionStackTraces" value="true"/>
+        </properties>
+    </persistence-unit>
+    <persistence-unit name="grepjob">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://local.db:3307/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="dsonserver"/>
+            <property name="hibernate.connection.password" value="wO5icApi7O134uQInOJekutAw4F83O"/>
+
+            <!-- Custom properties -->
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+            <!--<property name="hibernate.show_sql" value="true"/>-->
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="hibernate.c3p0.max_size" value="1"/>
+            <property name="hibernate.c3p0.min_size" value="5"/>
+            <property name="hibernate.c3p0.timeout" value="60"/>
+            <property name="hibernate.c3p0.max_statements" value="0"/>
+            <property name="hibernate.c3p0.idle_test_period" value="60"/>
+            <property name="hibernate.c3p0.acquire_increment" value="5"/>
+            <property name="hibernate.c3p0.preferredTestQuery" value="select 1;"/>
+
+        </properties>
+    </persistence-unit>
+    <persistence-unit name="grepbackup">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://db2:3307/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="dsonserver"/>
+            <property name="hibernate.connection.password" value="wO5icApi7O134uQInOJekutAw4F83O"/>
+
+            <!-- Custom properties -->
+            <property name="hibernate.physical_naming_strategy" value="monster.util.CustomNamingStrategy"/>
+            <!--<property name="hibernate.show_sql" value="true"/>-->
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="hibernate.c3p0.max_size" value="5"/>
+            <property name="hibernate.c3p0.min_size" value="5"/>
+            <property name="hibernate.c3p0.timeout" value="60"/>
+            <property name="hibernate.c3p0.max_statements" value="0"/>
+            <property name="hibernate.c3p0.idle_test_period" value="60"/>
+            <property name="hibernate.c3p0.acquire_increment" value="5"/>
+            <property name="hibernate.c3p0.preferredTestQuery" value="select 1;"/>
+
+        </properties>
+    </persistence-unit>
+    <persistence-unit name="testtest">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+
+        <properties>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.connection.url"
+                      value="jdbc:mysql://localhost:3306/dson?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true"/>
+            <property name="hibernate.connection.driver_class" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.connection.username" value="root"/>
+            <property name="hibernate.connection.password" value="vertrigo"/>
+
+            <!-- Custom properties -->
+            <property name="hibernate.ejb.naming_strategy" value="org.hibernate.cfg.ImprovedNamingStrategy"/>
+            <!--<property name="hibernate.show_sql" value="true"/>-->
+
+            <!-- Use the C3P0 connection pool provider -->
+            <property name="hibernate.c3p0.max_size" value="5"/>
+            <property name="hibernate.c3p0.min_size" value="5"/>
+            <property name="hibernate.c3p0.timeout" value="60"/>
+            <property name="hibernate.c3p0.max_statements" value="0"/>
+            <property name="hibernate.c3p0.idle_test_period" value="60"/>
+            <property name="hibernate.c3p0.acquire_increment" value="5"/>
+            <property name="hibernate.c3p0.preferredTestQuery" value="select 1;"/>
+
+        </properties>
+    </persistence-unit>
+</persistence>
+
+       

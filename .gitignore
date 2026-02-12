@@ -1,0 +1,11 @@
+/.idea/
+/target/
+*.iml
+/logs/
+/battlelogs/
+/tund.bat
+/tund.scp
+/tu.bat
+/deployTestTu.scp
+/tuDeploy.bat
+/xshell.bat
